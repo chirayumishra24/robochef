@@ -4,6 +4,7 @@ import { ChapterLayout } from '@/components/layout/ChapterLayout';
 import { motion } from 'framer-motion';
 import { Video, ArrowRight, ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function Chapter1_2() {
   return (
@@ -25,6 +26,21 @@ export default function Chapter1_2() {
            <div>
              <h2 className="text-3xl md:text-4xl font-black text-slate-800 tracking-tight">Time for a Video! 🍿</h2>
              <p className="text-slate-600 font-medium text-lg mt-2">Grab some phantom popcorn and pay close attention!</p>
+           </div>
+        </div>
+
+        {/* Catering Image Context */}
+        <div className="bg-white rounded-3xl p-6 shadow-md border-2 border-slate-100 mb-10 overflow-hidden relative">
+           <div className="flex flex-col md:flex-row gap-6 items-center">
+             <div className="w-full md:w-1/2 rounded-2xl overflow-hidden shadow-lg relative aspect-video">
+               <Image src="/images/catering-kitchen.jpg" alt="Large scale catering kitchen" fill className="object-cover" />
+             </div>
+             <div className="w-full md:w-1/2">
+               <h3 className="text-2xl font-black text-slate-800 mb-3">Large Scale Cooking 🏢</h3>
+               <p className="text-lg text-slate-600 font-medium leading-relaxed">
+                 Large kitchens have to make thousands of meals. It's hot, busy, and takes many people. Now imagine if a robot could handle some of the hardest jobs! Watch the videos to see how <strong>automated machines</strong> change everything.
+               </p>
+             </div>
            </div>
         </div>
 

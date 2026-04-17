@@ -4,6 +4,7 @@ import { ChapterLayout } from '@/components/layout/ChapterLayout';
 import { motion } from 'framer-motion';
 import { Presentation, Brain, Key, ArrowRight, ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useState } from 'react';
 import confetti from 'canvas-confetti';
 
@@ -85,14 +86,19 @@ export default function Chapter2_2() {
         viewport={{ once: true }}
         className="glass-panel p-8 md:p-12 mb-10 overflow-hidden relative border border-brand-blue/30"
       >
-         <div className="flex items-center gap-4 mb-8">
+          <div className="flex items-center gap-4 mb-8">
             <div className="bg-gradient-to-br from-brand-blue to-cyan-500 p-4 rounded-2xl shadow-xl">
               <Presentation className="w-8 h-8 text-white" />
             </div>
             <h2 className="text-3xl md:text-4xl font-black text-slate-800 tracking-tight">Presentation Time!</h2>
           </div>
 
-          <p className="text-xl text-slate-700 font-medium mb-8">Each group must present their innovative food machine and answer:</p>
+          <div className="flex flex-col md:flex-row gap-8 mb-8 items-center">
+            <div className="w-full md:w-1/3 rounded-2xl overflow-hidden shadow-lg relative aspect-[4/3]">
+              <Image src="/images/kids-presenting.jpg" alt="Kids presenting their ideas to class" fill className="object-cover" />
+            </div>
+            <p className="text-xl text-slate-700 font-medium md:w-2/3">Each group must present their innovative food machine and answer:</p>
+          </div>
 
           <div className="grid md:grid-cols-2 gap-4">
              <div className="bg-white/70 p-6 rounded-2xl border-l-8 border-brand-orange shadow-sm flex items-start gap-4">

@@ -4,6 +4,7 @@ import { ChapterLayout } from '@/components/layout/ChapterLayout';
 import { motion } from 'framer-motion';
 import { BookOpen } from 'lucide-react';
 import { RestaurantGame } from '@/components/ui/RestaurantGame';
+import Image from 'next/image';
 
 export default function Chapter1_1() {
   return (
@@ -25,9 +26,25 @@ export default function Chapter1_1() {
           <h2 className="text-3xl md:text-4xl font-black text-slate-800 tracking-tight">The Busy World of Food</h2>
         </div>
         
-        <p className="text-xl md:text-2xl text-slate-700 font-medium leading-relaxed mb-10">
+        <p className="text-xl md:text-2xl text-slate-700 font-medium leading-relaxed mb-8">
           Restaurants, food courts, and cafes serve thousands of meals every day. Have you ever wondered how they keep up?
         </p>
+
+        {/* Real-world images */}
+        <div className="grid md:grid-cols-2 gap-4 mb-10">
+          <div className="rounded-2xl overflow-hidden shadow-lg border-2 border-white/50 relative aspect-[4/3]">
+            <Image src="/images/waiting-restaurant.jpg" alt="People waiting at a busy restaurant" fill className="object-cover" />
+            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+              <p className="text-white font-bold text-sm">⏳ Long wait times at busy restaurants</p>
+            </div>
+          </div>
+          <div className="rounded-2xl overflow-hidden shadow-lg border-2 border-white/50 relative aspect-[4/3]">
+            <Image src="/images/school-canteen.jpg" alt="Busy school canteen at lunchtime" fill className="object-cover" />
+            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4">
+              <p className="text-white font-bold text-sm">🏫 School canteens serve hundreds daily</p>
+            </div>
+          </div>
+        </div>
 
         <div className="bg-gradient-to-r from-brand-yellow/20 to-brand-orange/20 p-8 rounded-3xl border border-brand-yellow/50 my-8 shadow-sm">
           <h3 className="font-black text-2xl text-slate-800 mb-6 flex items-center gap-3">
@@ -50,10 +67,17 @@ export default function Chapter1_1() {
         </div>
 
         <div className="bg-slate-50 border border-slate-200 rounded-3xl p-8 mb-8 shadow-sm">
-          <h3 className="text-2xl font-black text-slate-800 mb-4">Meet RoboBurger 🍔😲</h3>
-          <p className="text-lg text-slate-600 font-medium leading-relaxed mb-6">
-            This session introduces the idea of RoboBurger, an automated machine created by two innovators that can cook burgers on its own. It works exactly like a <span className="font-bold text-brand-orange">mini automated kitchen!</span>
-          </p>
+          <div className="flex flex-col md:flex-row gap-6 items-center mb-6">
+            <div className="w-full md:w-1/3 rounded-2xl overflow-hidden shadow-md relative aspect-square flex-shrink-0">
+              <Image src="/images/burger.jpg" alt="A delicious burger" fill className="object-cover" />
+            </div>
+            <div>
+              <h3 className="text-2xl font-black text-slate-800 mb-4">Meet RoboBurger 🍔😲</h3>
+              <p className="text-lg text-slate-600 font-medium leading-relaxed">
+                This session introduces the idea of RoboBurger, an automated machine created by two innovators that can cook burgers on its own. It works exactly like a <span className="font-bold text-brand-orange">mini automated kitchen!</span>
+              </p>
+            </div>
+          </div>
 
           <div className="grid md:grid-cols-2 gap-4 mt-6">
             <div className="bg-white p-4 rounded-xl shadow-sm font-bold text-slate-700 border-l-4 border-brand-green">👉 Cooks burgers automatically</div>

@@ -4,6 +4,7 @@ import { ChapterLayout } from '@/components/layout/ChapterLayout';
 import { motion } from 'framer-motion';
 import { Target, CheckCircle2, Users, Lightbulb, ArrowRight, ArrowLeft, Pencil, Brain, Sparkles } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useState } from 'react';
 import confetti from 'canvas-confetti';
 import { useGrade } from '@/context/GradeContext';
@@ -103,9 +104,16 @@ export default function Chapter2_1() {
           <h2 className="text-4xl font-black text-white mb-4 relative z-10 drop-shadow-md">The Challenge</h2>
         </div>
         <div className="p-8 md:p-12 md:w-2/3 bg-white/90">
-          <p className="text-2xl text-slate-700 font-bold mb-6 leading-relaxed">
-            RoboBurger can make burgers automatically. But restaurants serve <span className="text-brand-orange">many different foods!</span>
-          </p>
+          <div className="flex flex-col xl:flex-row gap-6 mb-6">
+            <div className="w-full xl:w-1/3 rounded-2xl overflow-hidden shadow-lg relative aspect-square xl:aspect-auto">
+              <Image src="/images/food-machine.jpg" alt="Automated futuristic food machine" fill className="object-cover" />
+            </div>
+            <div className="w-full xl:w-2/3 flex items-center">
+              <p className="text-2xl text-slate-700 font-bold leading-relaxed">
+                RoboBurger can make burgers automatically. But restaurants serve <span className="text-brand-orange">many different foods!</span>
+              </p>
+            </div>
+          </div>
           <div className="bg-brand-orange/10 border-2 border-brand-orange/30 rounded-3xl p-8 relative">
             <div className="absolute -top-5 left-8 bg-brand-orange text-white px-6 py-2 rounded-xl font-bold uppercase tracking-widest text-sm shadow-md">Your Mission</div>
             <p className="text-slate-800 font-black text-2xl mb-6 mt-4">
