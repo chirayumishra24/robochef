@@ -28,15 +28,57 @@ export default function Chapter1_2() {
            </div>
         </div>
 
-        <div className="bg-slate-800 rounded-3xl p-4 md:p-6 shadow-2xl mb-10 border-4 border-brand-purple/20">
-          <div className="aspect-video w-full rounded-2xl overflow-hidden bg-black relative">
-            <iframe 
-              className="absolute inset-0 w-full h-full"
-              src="https://www.youtube.com/embed/vePxzr815Qo" 
-              title="Sneak Peek: Meet Roboburger - Shark Tank" 
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-              allowFullScreen>
-            </iframe>
+        <div className="grid md:grid-cols-2 gap-6 mb-10">
+          <div className="bg-slate-800 rounded-3xl p-3 md:p-4 shadow-2xl border-4 border-brand-purple/20">
+            <p className="text-white font-bold text-sm mb-2 px-2">🎬 Sneak Peek: Meet RoboBurger</p>
+            <div className="aspect-video w-full rounded-2xl overflow-hidden bg-black relative">
+              <iframe 
+                className="absolute inset-0 w-full h-full"
+                src="https://www.youtube.com/embed/vePxzr815Qo" 
+                title="Sneak Peek: Meet Roboburger - Shark Tank" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowFullScreen>
+              </iframe>
+            </div>
+          </div>
+
+          <div className="bg-slate-800 rounded-3xl p-3 md:p-4 shadow-2xl border-4 border-brand-blue/20">
+            <p className="text-white font-bold text-sm mb-2 px-2">🤖 How Robot Kitchens Work</p>
+            <div className="aspect-video w-full rounded-2xl overflow-hidden bg-black relative">
+              <iframe 
+                className="absolute inset-0 w-full h-full"
+                src="https://www.youtube.com/embed/D0UpDhPMlw0" 
+                title="How Robot Kitchens Work" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowFullScreen>
+              </iframe>
+            </div>
+          </div>
+
+          <div className="bg-slate-800 rounded-3xl p-3 md:p-4 shadow-2xl border-4 border-brand-orange/20">
+            <p className="text-white font-bold text-sm mb-2 px-2">🍔 Automated Food Machines</p>
+            <div className="aspect-video w-full rounded-2xl overflow-hidden bg-black relative">
+              <iframe 
+                className="absolute inset-0 w-full h-full"
+                src="https://www.youtube.com/embed/RNHAISIQpuU" 
+                title="Automated Food Machines" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowFullScreen>
+              </iframe>
+            </div>
+          </div>
+
+          <div className="bg-slate-800 rounded-3xl p-3 md:p-4 shadow-2xl border-4 border-brand-green/20">
+            <p className="text-white font-bold text-sm mb-2 px-2">🚀 The Future of Food</p>
+            <div className="aspect-video w-full rounded-2xl overflow-hidden bg-black relative">
+              <iframe 
+                className="absolute inset-0 w-full h-full"
+                src="https://www.youtube.com/embed/Wf6aa-TwHRE" 
+                title="The Future of Food" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowFullScreen>
+              </iframe>
+            </div>
           </div>
         </div>
 

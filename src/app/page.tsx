@@ -3,7 +3,7 @@
 import { ChapterLayout } from '@/components/layout/ChapterLayout';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { Target, Award, BookOpen, Video, HelpCircle, Users, Pencil, Brain } from 'lucide-react';
+import { Target, Award, BookOpen, Video, HelpCircle, Users, Pencil, Brain, Gamepad2, Lightbulb } from 'lucide-react';
 import { useGrade } from '@/context/GradeContext';
 
 const CHAPTERS = [
@@ -69,7 +69,25 @@ const CHAPTERS = [
     colorClass: "from-yellow-500 to-lime-400",
     href: "/2.3",
     grades: [3, 4],
-  }
+  },
+  {
+    id: "3.1",
+    title: "3.1 RoboChef Quiz Challenge",
+    description: "The robot asks you 10 quiz questions one at a time. Can you get a perfect score?",
+    icon: <Gamepad2 className="w-8 h-8 text-white" />,
+    colorClass: "from-red-500 to-pink-400",
+    href: "/3.1",
+    grades: [3, 4],
+  },
+  {
+    id: "3.2",
+    title: "3.2 Riddle Time",
+    description: "Solve 20 fun riddles about food, machines, and inventions!",
+    icon: <Lightbulb className="w-8 h-8 text-white" />,
+    colorClass: "from-amber-500 to-yellow-400",
+    href: "/3.2",
+    grades: [3, 4],
+  },
 ];
 
 const containerVariants = {

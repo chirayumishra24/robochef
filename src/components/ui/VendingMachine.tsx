@@ -148,8 +148,7 @@ export function VendingMachine() {
 
             {/* Control Panel */}
             <div className="px-4 pb-4">
-              <div className="bg-slate-800/80 border-2 border-slate-600 rounded-2xl p-4">
-                <div className="grid grid-cols-[1fr,auto] gap-4 items-center">
+              <div className="bg-slate-800/80 border-2 border-slate-600 rounded-2xl p-4 space-y-3">
                   {/* LCD Screen */}
                   <div className="bg-black rounded-xl p-3 border-2 border-slate-600 font-mono min-h-[80px] flex flex-col justify-center relative overflow-hidden">
                     {/* CRT scanline effect */}
@@ -203,30 +202,18 @@ export function VendingMachine() {
                     </AnimatePresence>
                   </div>
 
-                  {/* Keypad & Dispense Button */}
-                  <div className="flex flex-col gap-2">
-                    {/* Mini keypad dots (decorative) */}
-                    <div className="grid grid-cols-3 gap-1">
-                      {[1,2,3,4,5,6,7,8,9].map(n => (
-                        <div key={n} className="w-6 h-6 bg-slate-600 rounded-lg border border-slate-500 flex items-center justify-center text-[10px] font-bold text-slate-400 hover:bg-slate-500 transition cursor-pointer">
-                          {n}
-                        </div>
-                      ))}
-                    </div>
-                    {/* Dispense button */}
-                    <button
-                      onClick={handleDispense}
-                      disabled={machineState !== 'selected'}
-                      className={`w-full py-2 rounded-xl font-black text-sm tracking-wider uppercase transition-all border-2 ${
-                        machineState === 'selected'
-                          ? 'bg-gradient-to-r from-green-500 to-emerald-500 text-white border-green-400 shadow-lg shadow-green-500/30 hover:scale-105 animate-pulse'
-                          : 'bg-slate-700 text-slate-500 border-slate-600 cursor-not-allowed'
-                      }`}
-                    >
-                      Dispense
-                    </button>
-                  </div>
-                </div>
+                  {/* Dispense button */}
+                  <button
+                    onClick={handleDispense}
+                    disabled={machineState !== 'selected'}
+                    className={`w-full py-3 rounded-xl font-black text-base tracking-wider uppercase transition-all border-2 ${
+                      machineState === 'selected'
+                        ? 'bg-gradient-to-r from-green-500 to-emerald-500 text-white border-green-400 shadow-lg shadow-green-500/30 hover:scale-[1.02] animate-pulse'
+                        : 'bg-slate-700 text-slate-500 border-slate-600 cursor-not-allowed'
+                    }`}
+                  >
+                    {machineState === 'selected' ? '🚀 Dispense Now' : 'Dispense'}
+                  </button>
               </div>
             </div>
 
